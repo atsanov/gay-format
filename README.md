@@ -47,7 +47,7 @@
 ## インストール
 
 ```bash
-git clone https://github.com/yourname/gay-format.git
+git clone https://github.com/atsanov/gay-format.git
 cd gay-format
 pip install -e .
 ```
